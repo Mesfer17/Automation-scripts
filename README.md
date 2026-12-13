@@ -40,7 +40,7 @@ bash disk_monitor.sh
 The monitoring results are appended to:
 
 ```text
-/root/juneor-script/disk_monitor.log
+$HOME/disk_monitor.log
 ```
 
 ### Example Output
